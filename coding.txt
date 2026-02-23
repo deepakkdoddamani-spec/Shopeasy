@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy - Online Shopping</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f3f3f3;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #131921;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #f0c14b;
+        }
+
+        .search-box {
+            width: 50%;
+            display: flex;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 8px;
+            border: none;
+            outline: none;
+        }
+
+        .search-box button {
+            padding: 8px 15px;
+            background-color: #febd69;
+            border: none;
+            cursor: pointer;
+        }
+
+        .cart {
+            background-color: #febd69;
+            padding: 8px 15px;
+            color: black;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(to right, #f0c14b, #ff9900);
+            padding: 60px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        /* Products */
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            padding: 40px;
+        }
+
+        .product-card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: scale(1.05);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-size: 20px;
+            color: green;
+            margin: 10px 0;
+        }
+
+        .product-card button {
+            padding: 8px 15px;
+            background-color: #f0c14b;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #131921;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="logo">ShopEasy</div>
+        <div class="search-box">
+            <input type="text" placeholder="Search for products">
+            <button>Search</button>
+        </div>
+        <div class="cart">Cart</div>
+    </div>
+
+    <div class="hero">
+        <h1>Welcome to ShopEasy</h1>
+        <p>Best Deals on Electronics & Accessories</p>
+    </div>
+
+    <div class="products">
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1518441902110-1fdbf0d4b70b?auto=format&fit=crop&w=400&q=60" alt="Headphones">
+            <h3>Wireless Headphones</h3>
+            <div class="price">₹2999</div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=400&q=60" alt="Smart Watch">
+            <h3>Smart Watch</h3>
+            <div class="price">₹4999</div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=400&q=60" alt="Gaming Mouse">
+            <h3>Gaming Mouse</h3>
+            <div class="price">₹1499</div>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1585386959984-a415522316b3?auto=format&fit=crop&w=400&q=60" alt="Bluetooth Speaker">
+            <h3>Bluetooth Speaker</h3>
+            <div class="price">₹1999</div>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 ShopEasy. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
